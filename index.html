@@ -1,0 +1,45 @@
+<!-- <!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello HTML</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+        const element = document.getElementById('root');
+        element.innerHTML="<h1>Hello </h1>";
+    </script>
+  </body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello React</title>
+  </head>
+  <body>
+    <div id="root"></div>
+
+   <!-- React CDN  -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+
+    <script>
+      const root = ReactDOM.createRoot(document.getElementById("root"));
+
+      const element = React.createElement("h1",null,"Hello World from React");
+        //tags props content 
+
+      root.render(element);
+    </script>
+  </body>
+</html>
+
+<!-- STEP 7: Create Nested React Elements
+const parent = React.createElement(
+  "div",
+  null,
+  React.createElement("h1", null, "I am H1"),
+  React.createElement("h2", null, "I am H2")
+); -->
+
